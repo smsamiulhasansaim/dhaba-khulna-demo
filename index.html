@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ধাবা @ রোড সাইড | Dhaba at Road Side — খুলনা</title>
+<meta name="description" content="ধাবা @ রোড সাইড — খুলনা। বিরিয়ানি, সাউথ ইন্ডিয়ান খাবার, ক্রিস্পি চিকেন, ফালুদা ও কফি। অর্ডার করতে কল বা WhatsApp করুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#4a1f0d;--dark2:#7c2d12;--accent:#c2410c;--accent2:#fdba74;--bg:#fdf8f0;--bg2:#f6e8d4;--ink:#2e1d12;--muted:#71584a;--line:#ead9c2;--white:#fff;--shadow:0 10px 30px rgba(0,0,0,.09);--shadow-lg:0 24px 48px rgba(0,0,0,.15);--ease:cubic-bezier(.22,.61,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Noto Serif Bengali',serif;line-height:1.3}
+.latin{font-family:'Noto Serif Bengali',serif;letter-spacing:.02em}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1120px;margin:0 auto;padding:0 22px}
+::selection{background:var(--accent);color:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:box-shadow .3s ease,border-color .3s ease}
+header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.18rem;color:var(--dark)}
+.brand-mark{width:42px;height:42px;flex:none;border-radius:12px;background:var(--dark);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.25);overflow:hidden}
+.brand-mark img{width:100%;height:100%;object-fit:cover}
+.brand small{display:block;font-family:'Noto Serif Bengali',serif;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);line-height:1.1}
+.nav-links{display:flex;gap:30px;font-weight:500;color:var(--muted)}
+.nav-links a{position:relative;padding:4px 0;transition:color .25s ease}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);border-radius:2px;transition:width .3s var(--ease)}
+.nav-links a:hover{color:var(--dark)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{background:var(--dark);color:#fff;padding:9px 20px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s ease}
+.nav-cta:hover{background:var(--accent);transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+@media(max-width:760px){.nav-links{display:none}}
+.hero{position:relative;min-height:560px;display:flex;align-items:center;overflow:hidden;background:var(--dark)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:heroZoom 14s var(--ease) both}
+@keyframes heroZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.8) 100%)}
+.hero-inner{position:relative;z-index:2;text-align:center;padding:96px 22px 90px;color:#fff;width:100%}
+.hero-inner>*{animation:heroUp .9s var(--ease) both}
+.hero-inner>*:nth-child(2){animation-delay:.12s}
+.hero-inner>*:nth-child(3){animation-delay:.24s}
+.hero-inner>*:nth-child(4){animation-delay:.36s}
+.hero-inner>*:nth-child(5){animation-delay:.48s}
+@keyframes heroUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px);padding:7px 18px;border-radius:999px;font-size:.92rem}
+.badge svg{color:var(--accent2)}
+.hero h1{font-size:clamp(2.1rem,6.4vw,3.6rem);margin:22px 0 14px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1 em{font-style:normal;color:var(--accent2)}
+.hero p.lead{max-width:660px;margin:0 auto 32px;color:#eef0ea;font-size:1.12rem}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:1rem;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s ease,border-color .25s ease}
+.btn svg{flex:none}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.28)}
+.btn-wa{background:#25d366;color:#062b16}
+.btn-wa:hover{background:#2fe07a}
+.btn-call{background:#fff;color:var(--dark)}
+.btn-call:hover{background:var(--bg)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-meta{margin-top:36px;display:flex;gap:14px 34px;justify-content:center;flex-wrap:wrap;font-size:.96rem;color:#dde5da}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{color:var(--accent2);flex:none}
+.hero-scroll{margin:44px auto 0;width:26px;height:42px;border:2px solid rgba(255,255,255,.55);border-radius:999px;position:relative}
+.hero-scroll::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:#fff;animation:scrollDot 1.8s ease-in-out infinite}
+@keyframes scrollDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{opacity:0}}
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 48px}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem}
+.kicker::before,.kicker::after{content:"";width:26px;height:1.5px;background:var(--accent);border-radius:2px}
+.sec-head h2{font-size:clamp(1.6rem,4vw,2.15rem);color:var(--dark);margin:12px 0 12px}
+.sec-head p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about-media{position:relative}
+.about-media img.main{width:100%;height:420px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow-lg)}
+.about-media img.logo{position:absolute;right:-14px;bottom:-22px;width:128px;height:128px;object-fit:cover;border-radius:18px;border:4px solid var(--bg);box-shadow:var(--shadow-lg);background:#fff}
+@media(max-width:560px){.about-media img.main{height:300px}.about-media img.logo{width:96px;height:96px}}
+.about-copy h2{font-size:clamp(1.55rem,3.6vw,2rem);color:var(--dark);margin-bottom:14px}
+.about-copy>p{color:var(--muted);margin-bottom:26px}
+.about-points{display:grid;gap:14px}
+.about-points li{list-style:none;display:flex;gap:12px;align-items:flex-start}
+.about-points .tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--bg2);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-top:2px}
+.about-points b{color:var(--dark)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 26px;box-shadow:var(--shadow);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s ease}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#ddd5c2}
+.card .icon{width:54px;height:54px;border-radius:16px;background:var(--bg2);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:transform .35s var(--ease),background .35s ease,color .35s ease}
+.card:hover .icon{transform:scale(1.08) rotate(-3deg);background:var(--dark);color:#fff}
+.card h3{font-size:1.16rem;color:var(--dark);margin-bottom:7px}
+.card p{color:var(--muted);font-size:.97rem}
+#menu{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.menu-card{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.menu-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}
+.menu-photo{overflow:hidden;aspect-ratio:4/3;position:relative}
+.menu-photo img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.menu-card:hover .menu-photo img{transform:scale(1.08)}
+.menu-tag{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.82);color:#fff;font-size:.82rem;font-weight:600;padding:5px 13px;border-radius:999px;backdrop-filter:blur(4px)}
+.menu-body{padding:22px 22px 24px}
+.menu-body h3{font-size:1.22rem;color:var(--dark)}
+.menu-body p{color:var(--muted);font-size:.95rem;margin:4px 0 14px}
+.menu-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.price{font-weight:700;color:var(--accent);font-size:.95rem}
+.order-link{display:inline-flex;align-items:center;gap:7px;color:var(--dark);font-weight:700;font-size:.95rem;border-bottom:2px solid var(--accent);padding-bottom:2px;transition:color .25s ease,gap .25s var(--ease)}
+.order-link:hover{color:var(--accent);gap:11px}
+.menu-note{text-align:center;margin-top:34px;color:var(--muted)}
+.menu-note a{color:var(--accent);font-weight:700;border-bottom:1.5px solid var(--accent)}
+.note-box{margin-top:28px;background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:18px 22px;color:var(--muted);font-size:.95rem}
+.note-box b{color:var(--dark)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 28px;box-shadow:var(--shadow)}
+.panel h3{color:var(--dark);margin-bottom:6px;font-size:1.3rem}
+.panel .sub{color:var(--muted);font-size:.95rem;margin-bottom:18px}
+.open-badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.open-badge .dot{width:9px;height:9px;border-radius:50%;background:currentColor;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.75)}}
+.open-badge.open{background:#e3f4e4;color:#1d6b2e}
+.open-badge.closed{background:#fbe9e7;color:#a93226}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;color:var(--accent)}
+.hours tr:last-child td{border-bottom:none}
+.hours tr.today td{color:var(--dark);font-weight:700}
+.hours tr.today td:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:1px}
+.contact-list{list-style:none;display:grid;gap:18px;margin-top:4px}
+.contact-list li{display:flex;gap:15px;align-items:flex-start}
+.contact-list .ic{width:46px;height:46px;flex:none;border-radius:13px;background:var(--bg2);color:var(--accent);display:flex;align-items:center;justify-content:center;transition:background .3s ease,color .3s ease,transform .3s var(--ease)}
+.contact-list li:hover .ic{background:var(--dark);color:#fff;transform:translateY(-2px)}
+.contact-list b{display:block;color:var(--dark);font-size:.98rem}
+.contact-list span{color:var(--muted);font-size:.95rem}
+.contact-list a.link{color:var(--accent);font-weight:600;word-break:break-all}
+.contact-list a.link:hover{color:var(--dark)}
+.map-btn{display:inline-flex;align-items:center;gap:9px;margin-top:20px;border:1.5px solid var(--dark);color:var(--dark);padding:11px 22px;border-radius:999px;font-weight:700;transition:background .25s ease,color .25s ease,transform .25s var(--ease),box-shadow .25s var(--ease)}
+.map-btn:hover{background:var(--dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,0,0,.22)}
+.order-box{margin-top:26px;background:linear-gradient(150deg,var(--dark),var(--dark2));color:#fff;border-radius:18px;padding:26px 24px;text-align:center}
+.order-box h3{color:#fff;margin-bottom:6px}
+.order-box p{color:#e8e4da;font-size:.95rem;margin-bottom:18px}
+.order-box .btn-wa{box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.gallery-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:640px){.gallery-strip{grid-template-columns:1fr}}
+.gallery-strip img{width:100%;height:230px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow);transition:transform .4s var(--ease)}
+.gallery-strip img:hover{transform:translateY(-4px) scale(1.02)}
+.doctor-card{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);flex-wrap:wrap}
+.doctor-card img.banner{max-width:340px;width:100%;border-radius:12px}
+.doctor-card .doc-info h3{color:var(--dark);font-size:1.35rem}
+.doctor-card .doc-info p{color:var(--muted)}
+footer{background:var(--dark);color:#d5d8cf;padding:56px 0 28px}
+.foot{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.foot h3{color:#fff;margin-bottom:10px;font-size:1.15rem}
+.foot p,.foot a{font-size:.95rem}
+.foot a{color:#d5d8cf;transition:color .25s ease}
+.foot a:hover{color:#fff}
+.foot .latin{color:var(--accent2);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase}
+.demo-line{margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);text-align:center;font-size:.9rem;color:#a9b39f}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.wa-float:hover{transform:translateY(-4px) scale(1.05);box-shadow:0 16px 32px rgba(0,0,0,.34)}
+</style>
+</head>
+<body>
+<header id="siteHeader">
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="ধাবা @ রোড সাইড">
+      <span class="brand-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V2M6 2v20M18 2c-1.5 1.5-2 4-2 6 0 2 1 3 2 3s2-1 2-3c0-2-.5-4.5-2-6zM18 13v9"/></svg></span>
+      <span>ধাবা @ রোড সাইড<small>Dhaba at Road Side</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">আমাদের সম্পর্কে</a>
+      <a href="#menu">মেনু</a>
+      <a href="#hours">খোলার সময়</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+    <a class="nav-cta" href="tel:+8801779970703">কল করুন</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-bg" src="images/hero.jpg" alt="ধাবা রেস্টুরেন্টের খাবারের পরিবেশ" fetchpriority="high">
+  <div class="container hero-inner">
+    <div class="badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V2M6 2v20M18 2c-1.5 1.5-2 4-2 6 0 2 1 3 2 3s2-1 2-3c0-2-.5-4.5-2-6zM18 13v9"/></svg>সাউথ ইন্ডিয়ান • বিরিয়ানি • ফাস্ট ফুড — খুলনা</div>
+    <h1>রাস্তার ধারে<br><em>আসল ধাবার স্বাদ</em></h1>
+    <p class="lead">ধাবা @ রোড সাইড — খুলনার পরিচিত রেস্টুরেন্ট। সুস্বাদু বিরিয়ানি, সাউথ ইন্ডিয়ান খাবার, ক্রিস্পি চিকেন আর ঠান্ডা ফালুদা — পরিবার নিয়ে আসার উপযুক্ত জায়গা।</p>
+    <div class="hero-btns">
+      <a class="btn btn-wa" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg> WhatsApp-এ অর্ডার করুন</a>
+      <a class="btn btn-call" href="tel:+8801779970703"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg> ০১৭৭৯-৯৭০৭০৩</a>
+    </div>
+    <div class="hero-meta">
+      <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> প্রতিদিন সকাল ১১টা – রাত ১০টা</span>
+      <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> আহসান আহমেদ রোড, খুলনা</span>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <img class="main" src="images/about.jpg" alt="ধাবায় চা বানানোর দৃশ্য" loading="lazy">
+        
+      </div>
+      <div class="about-copy reveal" style="--d:.12s">
+        <div class="kicker">আমাদের সম্পর্কে</div>
+        <h2>বিরিয়ানি থেকে দোসা — সবই এক ঠিকানায়</h2>
+        <p>আহসান আহমেদ রোডে অবস্থিত ধাবা @ রোড সাইড তাদের বিরিয়ানি আর সাউথ ইন্ডিয়ান খাবারের জন্য পরিচিত। নিজেদের ভাষায় — South Indian Food, Crispy Chicken, Indian Spicy, Beverage, Soft Ice Creams, Fast Food, Sandwich।</p>
+        <ul class="about-points"><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>সিগনেচার বিরিয়ানি</b> — সুস্বাদু বিরিয়ানি আর নানা ধরনের কারি</span></li><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>সাউথ ইন্ডিয়ান খাবার</b> — দোসা, থালিসহ দক্ষিণ ভারতীয় স্বাদ</span></li><li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><b>৩.৪ রেটিং</b> — ১৫৮টি রিভিউতে গ্রাহকদের মতামত</span></li></ul>
+      </div>
+    </div>
+    <div class="why-grid" style="margin-top:64px"><div class="card reveal" style="--d:"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V2M6 2v20M18 2c-1.5 1.5-2 4-2 6 0 2 1 3 2 3s2-1 2-3c0-2-.5-4.5-2-6zM18 13v9"/></svg></div><h3>বিরিয়ানি ও কারি</h3><p>সুস্বাদু বিরিয়ানি আর নানা স্বাদের কারি — ধাবার সবচেয়ে পরিচিত খাবার।</p></div><div class="card reveal" style="--d:.08s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 9-9 5-1 7-1 7-1s0 3-1 7c-1 6-5 9-8 10z"/><path d="M4 21c4-6 8-9 12-11"/></svg></div><h3>সাউথ ইন্ডিয়ান স্বাদ</h3><p>দোসা আর থালিসহ দক্ষিণ ভারতীয় খাবারের আসল স্বাদ।</p></div><div class="card reveal" style="--d:.16s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-2.8 7-6.5 0-3-2-5.5-3.5-7C14 7 13 5 13 2c-3 2-5 5-5 8-1.5-.5-2-2-2-3.5C4.5 9 5 12 5 14c0 4 2.6 8 7 8z"/></svg></div><h3>ক্রিস্পি চিকেন</h3><p>মচমচে ক্রিস্পি চিকেন আর ইন্ডিয়ান স্পাইসি আইটেম।</p></div><div class="card reveal" style="--d:.24s"><div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 9h1a4 4 0 1 1 0 8h-1M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M7 2v2M11 2v2M15 2v2"/></svg></div><h3>ফালুদা ও কফি</h3><p>ঠান্ডা ফালুদা, কফি আর নানা পানীয় — খাবারের শেষে মিষ্টি সমাপ্তি।</p></div></div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">আমাদের মেনু</div>
+      <h2>জনপ্রিয় আইটেম</h2>
+      <p>ফেসবুক ও ইনস্টাগ্রামে তালিকাভুক্ত আমাদের জনপ্রিয় খাবারগুলো। সম্পূর্ণ মেনু ও আজকের অফার জানতে কল বা WhatsApp করুন।</p>
+    </div>
+    <div class="menu-grid"><article class="menu-card reveal" style="--d:"><div class="menu-photo"><img src="images/biryani.jpg" alt="বিরিয়ানি" loading="lazy"><span class="menu-tag">সবচেয়ে জনপ্রিয়</span></div><div class="menu-body"><h3>বিরিয়ানি</h3><p>ধাবার সিগনেচার সুস্বাদু বিরিয়ানি</p><div class="menu-foot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AC%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">অর্ডার করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="menu-card reveal" style="--d:.08s"><div class="menu-photo"><img src="images/dosa.jpg" alt="সাউথ ইন্ডিয়ান দোসা" loading="lazy"></div><div class="menu-body"><h3>সাউথ ইন্ডিয়ান দোসা</h3><p>মচমচে দোসা, চাটনি ও সাম্বারসহ</p><div class="menu-foot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%89%E0%A6%A5%20%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%20%E0%A6%A6%E0%A7%8B%E0%A6%B8%E0%A6%BE%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">অর্ডার করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="menu-card reveal" style="--d:.16s"><div class="menu-photo"><img src="images/thali.jpg" alt="স্পেশাল থালি" loading="lazy"></div><div class="menu-body"><h3>স্পেশাল থালি</h3><p>নানা পদের থালি — পরিবারের জন্য উপযুক্ত</p><div class="menu-foot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B6%E0%A6%BE%E0%A6%B2%20%E0%A6%A5%E0%A6%BE%E0%A6%B2%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">অর্ডার করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="menu-card reveal" style="--d:"><div class="menu-photo"><img src="images/crispy.jpg" alt="ক্রিস্পি চিকেন" loading="lazy"></div><div class="menu-body"><h3>ক্রিস্পি চিকেন</h3><p>মচমচে ক্রিস্পি চিকেন</p><div class="menu-foot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%BF%20%E0%A6%9A%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%A8%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">অর্ডার করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article><article class="menu-card reveal" style="--d:.08s"><div class="menu-photo"><img src="images/faluda.jpg" alt="ফালুদা" loading="lazy"></div><div class="menu-body"><h3>ফালুদা</h3><p>ঠান্ডা, মিষ্টি ফালুদা — খাবারের শেষে</p><div class="menu-foot"><span class="price">দাম জানতে যোগাযোগ করুন</span><a class="order-link" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%AB%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%A6%E0%A6%BE%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">অর্ডার করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></article></div>
+    <p class="menu-note reveal">দাম ও সম্পূর্ণ মেনু জানতে <a href="https://wa.me/8801779970703">WhatsApp করুন</a> অথবা <a href="tel:+8801779970703">কল করুন ০১৭৭৯-৯৭০৭০৩</a>।</p>
+    
+  </div>
+</section>
+
+<section id="hours">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="kicker">খোলার সময় ও যোগাযোগ</div>
+      <h2>আমাদের খুঁজে পান</h2>
+    </div>
+    <div class="split">
+      <div class="panel reveal">
+        <h3>খোলার সময়</h3>
+        <p class="sub">সপ্তাহের সাত দিনই খোলা থাকে</p>
+        <span class="open-badge" id="openBadge"><span class="dot"></span><span id="openText">যাচাই করা হচ্ছে…</span></span>
+        <table class="hours" id="hoursTable"><tr data-day="6"><td>শনিবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="0"><td>রবিবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="1"><td>সোমবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="2"><td>মঙ্গলবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="3"><td>বুধবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="4"><td>বৃহস্পতিবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr><tr data-day="5"><td>শুক্রবার</td><td>সকাল ১১:০০ — রাত ১০:০০</td></tr></table>
+        
+      </div>
+      <div class="panel reveal" style="--d:.12s" id="contact">
+        <h3>যোগাযোগ</h3>
+        <p class="sub">অর্ডার বা যেকোনো তথ্যের জন্য যোগাযোগ করুন</p>
+        <ul class="contact-list"><li><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div><div><b>ফোন</b><a class="link" href="tel:+8801779970703">+880 1779-970703</a></div></li><li><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg></div><div><b>WhatsApp</b><a class="link" href="https://wa.me/8801779970703" target="_blank" rel="noopener">wa.me/8801779970703</a></div></li><li><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></div><div><b>ফেসবুক</b><a class="link" href="https://www.facebook.com/Dhaba-Road-Side-213637619395370/" target="_blank" rel="noopener">Dhaba @ Road Side — ফেসবুক পেজ</a></div></li><li><div class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>ঠিকানা</b><span>৪৮/৬, আহসান আহমেদ রোড, খুলনা<br>48/6, Ahsan Ahmed Road, Khulna</span></div></li></ul>
+        <a class="map-btn" href="https://www.google.com/maps/search/?api=1&amp;query=22.810633%2C89.566273" target="_blank" rel="noopener"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> গুগল ম্যাপে দেখুন</a>
+        <div class="order-box">
+          <h3>অর্ডার করতে চান?</h3>
+          <p>WhatsApp-এ মেসেজ করুন অথবা সরাসরি কল করুন — আমরা দ্রুত সাড়া দেব।</p>
+          <a class="btn btn-wa" href="https://wa.me/8801779970703?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ অর্ডার করুন</a>
+        </div>
+      </div>
+    </div>
+    <div class="note-box reveal"><b>তথ্যের গরমিল (দয়া করে নিশ্চিত করুন):</b> বন্ধের সময় এক জায়গায় রাত ১০:০০ আর আরেক জায়গায় রাত ১০:৩০ দেখায়; ঠিকানায় এক জায়গায় ৪৮/৬ আর ব্যবসার কার্ডে ৪৮/১ লেখা আছে; যোগাযোগের নম্বর হিসেবে আরেকটি তালিকায় ০১৭৯২-১৯৩৯৮৬ দেখায়। এই সাইটে প্রধান নম্বর হিসেবে ০১৭৭৯-৯৭০৭০৩ ব্যবহার করা হয়েছে।</div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <h3>ধাবা @ রোড সাইড</h3>
+        <p class="latin">Dhaba at Road Side</p>
+        <p>রেস্টুরেন্ট — সাউথ ইন্ডিয়ান ও ফাস্ট ফুড<br>আহসান আহমেদ রোড, খুলনা</p>
+      </div>
+      <div>
+        <h3>যোগাযোগ</h3>
+        <p>ফোন: <a href="tel:+8801779970703">+880 1779-970703</a><br>
+        WhatsApp: <a href="https://wa.me/8801779970703" target="_blank" rel="noopener">wa.me/8801779970703</a><br>
+        ফেসবুক: <a href="https://www.facebook.com/Dhaba-Road-Side-213637619395370/" target="_blank" rel="noopener">Dhaba @ Road Side</a></p>
+      </div>
+      <div>
+        <h3>খোলার সময়</h3>
+        <p>প্রতিদিন: সকাল ১১:০০ — রাত ১০:০০</p>
+      </div>
+    </div>
+    <div class="demo-line">ডেমো ওয়েবসাইট — NORTH Developer RNG</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/8801779970703" target="_blank" rel="noopener" aria-label="WhatsApp-এ যোগাযোগ করুন"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.4-.5c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script>
+(function(){
+  var header=document.getElementById('siteHeader');
+  var onScroll=function(){header.classList.toggle('scrolled',window.scrollY>8)};
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+  },{threshold:.12,rootMargin:'0px 0px -32px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  var sched={0:[660,1320],1:[660,1320],2:[660,1320],3:[660,1320],4:[660,1320],5:[660,1320],6:[660,1320]};
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dhaka'}));
+    var day=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+    document.querySelectorAll('#hoursTable tr').forEach(function(tr){
+      if(parseInt(tr.getAttribute('data-day'),10)===day) tr.classList.add('today');
+    });
+    var badge=document.getElementById('openBadge'), txt=document.getElementById('openText');
+    var s=sched[day];
+    if(s && mins>=s[0] && mins<s[1]){badge.classList.add('open');txt.textContent='এখন খোলা আছে';}
+    else if(s){badge.classList.add('closed');txt.textContent='এখন বন্ধ';}
+    else{badge.classList.add('closed');txt.textContent='আজ বন্ধ — কল করে জেনে নিন';}
+  }catch(e){document.getElementById('openBadge').style.display='none';}
+})();
+</script>
+</body>
+</html>
